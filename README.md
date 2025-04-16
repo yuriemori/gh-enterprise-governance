@@ -1,0 +1,2 @@
+# enterprise-governance
+GitHub Enterpriseのガバナンス設計レコード用Repos
